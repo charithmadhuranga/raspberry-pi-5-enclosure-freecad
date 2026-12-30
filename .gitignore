@@ -1,0 +1,6 @@
+*.FCBak
+*.FCStd1
+__pycache__/
+.claude/
+renders/.exploded_labels.json
+.DS_Store
