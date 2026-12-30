@@ -8,6 +8,7 @@
 [![FreeCAD 1.1](https://img.shields.io/badge/FreeCAD-1.1-418FDE?logo=freecad&logoColor=white)](https://www.freecad.org/)
 [![Designed with Claude Code](https://img.shields.io/badge/Designed%20with-Claude%20Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 [![FreeCAD MCP](https://img.shields.io/badge/MCP-freecad--mcp-5A45FF)](https://github.com/neka-nat/freecad-mcp)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 ![Supports: none](https://img.shields.io/badge/Print%20supports-none-2EA44F)
 ![Status: prototype](https://img.shields.io/badge/Status-prototype%2C%20not%20yet%20printed-F2A900)
 
@@ -156,6 +157,11 @@ is clear, and that the STL files are watertight. See [section 9 of the spec](spe
 ```
 
 </details>
+
+## License
+
+The design files, scripts and documentation are released under the [MIT License](LICENSE).
+The Raspberry Pi 5 reference model and the engraving font keep their own licences, listed below.
 
 ## Credits
 
